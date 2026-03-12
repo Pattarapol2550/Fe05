@@ -1,8 +1,13 @@
+
 import styles from './card.module.css'
 import  Image from 'next/image'
+import InteractiveCard from './InteractiveCard';
+
 export default function Card({venueName, imgSrc ,desc} : {venueName : string , imgSrc : string ,desc : string}){
+   
     return(
-        <div className={styles.card}>
+        <InteractiveCard contentName={venueName}>
+           
             <div className={styles.cardimg}>
                 <Image src={imgSrc}
                 alt = 'picture card'
@@ -16,6 +21,6 @@ export default function Card({venueName, imgSrc ,desc} : {venueName : string , i
                 </p>
             </div>
 
-        </div>
+        </InteractiveCard>
     );
 }
